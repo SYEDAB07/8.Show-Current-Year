@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Current Date & Time</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="card">
+    <div class="header-image">📅</div>
+    <h1>Current Date & Time</h1>
+    <div class="year" id="yearDisplay">2000</div>
+
+    <div class="date-section">
+      <div class="item">
+        <div class="label">Month</div>
+        <div class="value" id="monthDisplay">January</div>
+      </div>
+      <div class="item">
+        <div class="label">Day</div>
+        <div class="value" id="dayDisplay">1</div>
+      </div>
+    </div>
+
+    <div class="full-date" id="fullDateDisplay">
+      Saturday, January 1, 2026
+    </div>
+
+    <div class="buttons">
+      <div class="btn btn-refresh" onclick="refreshDateTime()">
+        🔄 Refresh Now
+      </div>
+      <div class="btn btn-auto" id="autoRefreshBtn" onclick="autoRefreshDateTime()">
+        ▶️ Auto Update
+      </div>
+    </div>
+  </div>
+  
+
+
+
+
+  <script src="./main.js"></script>
+</body>
+</html>
